@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# 가상환경
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# 입출력 데이터 (용량 큼, 개인정보 포함 가능)
+input/
+output/
+captures/
+tests/tmp/
+
+# PointNet++ pretrained weight (수백 MB)
+models/
+
+# 3DGS 학습 결과 (수 GB)
+outputs_gaussian/
+*.ply
+*.splat
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code 설정 (로컬 전용)
+.claude/
+
+# 로그
+*.log
+logs/
